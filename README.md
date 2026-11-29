@@ -18,8 +18,8 @@ Aplikasi web untuk mengelola perpustakaan sekolah dasar: pendataan buku dan angg
 ### Halaman Login
 Pengguna masuk menggunakan username dan password.
 
-![Halaman Login](<img width="1366" height="607" alt="Login-Perpustakaan-11-29-2026_07_41_AM" src="https://github.com/user-attachments/assets/e3a24922-6322-499f-a764-d83f994566c4" />
-)
+![Halaman Login] <img width="1366" height="607" alt="Login-Perpustakaan-11-29-2026_07_41_AM" src="https://github.com/user-attachments/assets/e3a24922-6322-499f-a764-d83f994566c4" />
+
 
 ### Dashboard Administrator
 Ringkasan data perpustakaan dalam satu halaman.
