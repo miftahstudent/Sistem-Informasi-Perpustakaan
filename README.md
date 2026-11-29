@@ -79,26 +79,6 @@ Pengelolaan akun yang dapat mengakses aplikasi.
 - Database: MySQL
 - Tampilan: Bootstrap, DataTables, Font Awesome (tema AdminLTE)
 
-## ⚙️ Instalasi
-
-> *Sesuaikan langkah berikut dengan struktur proyekmu.*
-
-```bash
-# 1. Clone repository
-git clone https://github.com/USERNAME/NAMA-REPO.git
-
-# 2. Pindahkan ke folder web server (htdocs/www)
-
-# 3. Import database
-#    Buat database baru lalu import file .sql yang disertakan
-
-# 4. Atur koneksi database
-#    Edit file konfigurasi (mis. config/koneksi.php)
-
-# 5. Jalankan melalui browser
-#    http://localhost/NAMA-FOLDER
-```
-
 ## 👤 Pengembang
 
 **Miftah**
@@ -106,4 +86,4 @@ Mahasiswa Ilmu Komputer
 
 ## 📄 Lisensi
 
-Proyek ini dibuat untuk keperluan pembelajaran dan penggunaan di lingkungan sekolah.![Uploading Login-Perpustakaan-11-29-2026_07_41_AM.png…]()
+Proyek ini dibuat untuk keperluan pembelajaran dan penggunaan di lingkungan sekolah.!
